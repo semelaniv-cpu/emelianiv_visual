@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Послуги | Emelianiv_visual</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="logo">Emelianiv_visual</div>
+    <nav class="nav">
+        <a href="intex.html2.html" class="nav-link">Головна</a>
+            <a href="about.html" class="nav-link">Про нас</a>
+            <a href="services.html" class="nav-link">Послуги</a>
+            <a href="portfolio.html" class="nav-link">Портфоліо</a>
+            <a href="contacts.html" class="nav-link">Контакти</a>
+    </nav>
+</header>
+
+<section class="services-hero">
+    <h1>Наші послуги та прайс</h1>
+</section>
+
+<section class="price-section">
+    <h2>Прайс</h2>
+    <ul>
+        <li>3D Візуалізація — від 7$/м²</li>
+        <li>Планування приміщення — від 10$/м²</li>
+        <li>Перепланування — від 12$/м²</li>
+        <li>Заміри — від 100$</li>
+        <li>Дизайн-проект — від 30$/м²</li>
+        <li>Ремонтні роботи — індивідуальний розрахунок</li>
+    </ul>
+</section>
+
+<section class="styles-section">
+    <h2>Стилі інтер'єру, які ми використовуємо в роботі з вашими об'єктами</h2>
+
+    <div class="style-grid">
+
+        <div class="style-card" onclick="openStyle('boho')">
+            <img src="photo/boho.jpg">
+            <button>Бохо</button>
+        </div>
+
+        <div class="style-card" onclick="openStyle('minimal')">
+            <img src="photo/minimal.jpg">
+            <button>Мінімалізм</button>
+        </div>
+
+        <div class="style-card" onclick="openStyle('loft')">
+            <img src="photo/loft.jpg">
+            <button>Лофт</button>
+        </div>
+<div class="style-card" onclick="openStyle('industrial')">
+    <img src="photo/industrial.jpg">
+    <button>Індустріальний</button>
+</div>
+
+<div class="style-card" onclick="openStyle('japandi')">
+    <img src="photo/japandi.jpg">
+    <button>Джапанді</button>
+</div>
+
+<div class="style-card" onclick="openStyle('neoclassic')">
+    <img src="photo/neoclassic.jpg">
+    <button>Неокласика</button>
+</div>
+
+<div class="style-card" onclick="openStyle('modern')">
+    <img src="photo/modern.jpg">
+    <button>Модерн</button>
+</div>
+
+<div class="style-card" onclick="openStyle('scandinavian')">
+    <img src="photo/scandinavian.jpg">
+    <button>Скандинавський</button>
+</div>
+
+<div class="style-card" onclick="openStyle('baroque')">
+    <img src="photo/baroque.jpg">
+    <button>Бароко</button>
+</div>
+
+    </div>
+</section>
+
+<!-- Бокова панель -->
+<div id="stylePanel" class="style-panel">
+    <span class="close-btn" onclick="closeStyle()">×</span>
+
+    <h3 id="styleTitle"></h3>
+    <p id="styleText"></p>
+
+    <div id="styleGallery" class="style-gallery"></div>
+</div>
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <img id="lightboxImg">
+</div>
+
+
+<script>
+function openStyle(style) {
+    const panel = document.getElementById("stylePanel");
+    const title = document.getElementById("styleTitle");
+    const text = document.getElementById("styleText");
+    const gallery = document.getElementById("styleGallery");
+
+    const styles = {
+
+        boho: {
+            title: "Бохо",
+            text: "Бохо — це свобода, етнічні мотиви, натуральні матеріали та тепла атмосфера.",
+            images: [
+                "photo/boho1.jpg",
+                "photo/boho2.jpg",
+                "photo/boho3.jpg",
+                "photo/boho4.jpg",
+                "photo/boho5.jpg"
+            ]
+        },
+
+        minimal: {
+            title: "Мінімалізм",
+            text: "Мінімалізм — чисті лінії, нейтральні кольори та максимум простору.",
+            images: [
+                "photo/minimal1.jpg",
+                "photo/minimal2.jpg",
+                "photo/minimal3.jpg",
+                "photo/minimal4.jpg",
+                "photo/minimal5.jpg"
+            ]
+        },
+
+        loft: {
+            title: "Лофт",
+            text: "Лофт — індустріальний стиль з бетоном, цеглою та металом.",
+            images: [
+                "photo/loft1.jpg",
+                "photo/loft2.jpg",
+                "photo/loft3.jpg",
+                "photo/loft4.jpg",
+                "photo/loft5.jpg"
+            ]
+        },
+
+        industrial: {
+            title: "Індустріальний",
+            text: "Грубі текстури, бетон, метал та відкриті конструкції.",
+            images: [
+                "photo/industrial1.jpg",
+                "photo/industrial2.jpg",
+                "photo/industrial3.jpg",
+                "photo/industrial4.jpg",
+                "photo/industrial5.jpg"
+            ]
+        },
+
+        japandi: {
+            title: "Джапанді",
+            text: "Поєднання японського мінімалізму та скандинавського затишку.",
+            images: [
+                "photo/japandi1.jpg",
+                "photo/japandi2.jpg",
+                "photo/japandi3.jpg",
+                "photo/japandi4.jpg",
+                "photo/japandi5.jpg"
+            ]
+        },
+
+        neoclassic: {
+            title: "Неокласика",
+            text: "Елегантність, симетрія та сучасне трактування класики.",
+            images: [
+                "photo/neoclassic1.jpg",
+                "photo/neoclassic2.jpg",
+                "photo/neoclassic3.jpg",
+                "photo/neoclassic4.jpg",
+                "photo/neoclassic5.jpg"
+            ]
+        },
+
+        modern: {
+            title: "Модерн",
+            text: "Плавні лінії, натуральні матеріали та витонченість.",
+            images: [
+                "photo/modern1.jpg",
+                "photo/modern2.jpg",
+                "photo/modern3.jpg",
+                "photo/modern4.jpg",
+                "photo/modern5.jpg"
+            ]
+        },
+
+        scandinavian: {
+            title: "Скандинавський",
+            text: "Світлі кольори, дерево та функціональність.",
+            images: [
+                "photo/scandinavian1.jpg",
+                "photo/scandinavian2.jpg",
+                "photo/scandinavian3.jpg",
+                "photo/scandinavian4.jpg",
+                "photo/scandinavian5.jpg"
+            ]
+        },
+
+        baroque: {
+            title: "Бароко",
+            text: "Розкіш, декоративність та величні форми.",
+            images: [
+                "photo/baroque1.jpg",
+                "photo/baroque2.jpg",
+                "photo/baroque3.jpg",
+                "photo/baroque4.jpg",
+                "photo/baroque5.jpg"
+            ]
+        }
+
+    };
+
+    title.innerText = styles[style].title;
+    text.innerText = styles[style].text;
+
+    gallery.innerHTML = "";
+
+    styles[style].images.forEach(img => {
+        const image = document.createElement("img");
+        image.src = img;
+        image.onclick = () => openLightbox(img);
+        gallery.appendChild(image);
+    });
+
+    panel.style.right = "0";
+}
+
+function closeStyle() {
+    document.getElementById("stylePanel").style.right = "-450px";
+}
+
+function openLightbox(src) {
+    const lightbox = document.getElementById("lightbox");
+    const img = document.getElementById("lightboxImg");
+
+    img.src = src;
+    lightbox.style.display = "flex";
+}
+
+function closeLightbox() {
+    document.getElementById("lightbox").style.display = "none";
+}
+</script>
+
+
+
+</body>
+</html>

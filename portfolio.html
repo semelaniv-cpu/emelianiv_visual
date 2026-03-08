@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфоліо | Emelianiv_visual</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Хедер -->
+<header class="main-header">
+    <div class="logo">Emelianiv_visual</div>
+    <nav class="nav">
+        <a href="intex.html2.html" class="nav-link">Головна</a>
+            <a href="about.html" class="nav-link">Про нас</a>
+            <a href="services.html" class="nav-link">Послуги</a>
+            <a href="portfolio.html" class="nav-link">Портфоліо</a>
+            <a href="contacts.html" class="nav-link">Контакти</a>
+    </nav>
+</header>
+
+<!-- Заголовок -->
+<section class="portfolio-hero">
+    <h1>Наші роботи</h1>
+    <p>Реальні інтер'єри та 3D-візуалізації</p>
+</section>
+
+<!-- Сітка робіт -->
+<section class="portfolio-grid">
+
+    <div class="portfolio-card">
+        <img src="photo/project1.jpg" alt="">
+    </div>
+
+    <div class="portfolio-card">
+        <img src="photo/project2.jpg" alt="">
+    </div>
+
+    <div class="portfolio-card">
+        <img src="photo/project3.jpg" alt="">
+    </div>
+
+    <div class="portfolio-card">
+        <img src="photo/japandi.jpg" alt="">
+    </div>
+
+    <div class="portfolio-card">
+        <img src="photo/japandi5.jpg" alt="">
+    </div>
+
+    <div class="portfolio-card">
+        <img src="photo/japandi2.jpg" alt="">
+    </div>
+
+    <div class="portfolio-card">
+        <img src="ПАРТФОЛІО/Спальня 2.jpg" alt="">
+    </div>
+
+    <div class="portfolio-card">
+        <img src="ПАРТФОЛІО/Спальня 6.jpg" alt="">
+    </div>
+
+    <div class="portfolio-card">
+        <img src="ПАРТФОЛІО/Спальня 10.jpg" alt="">
+    </div>
+    
+    <div class="portfolio-card">
+        <img src="ПАРТФОЛІО/Рендер_камера_3_1_копия_2_БЕЗ_РОЗЕТОК.jpg" alt="">
+    </div>
+
+    <div class="portfolio-card">
+        <img src="ПАРТФОЛІО/Рендер_камера_5_1_копия_БЕЗ_РОЗЕТОК_.jpg" alt="">
+    </div>
+
+    <div class="portfolio-card">
+        <img src="ПАРТФОЛІО/рендер камера 7. 3 копия.jpg" alt="">
+    </div>
+
+    <div class="portfolio-card">
+        <img src="ПАРТФОЛІО/рендер камера 8. 1 копия 3.jpg" alt="">
+    </div>
+
+    <div class="portfolio-card">
+        <img src="ПАРТФОЛІО/Рендер камера 4. 1 копия.jpg" alt="">
+    </div>
+
+    <div class="portfolio-card">
+        <img src="ПАРТФОЛІО/Рендер камера 6. 1 копия.jpg" alt="">
+    </div>
+
+    <div class="portfolio-card">
+        <img src="ПАРТФОЛІО/РАКУРС 2 копия.jpg" alt="">
+    </div>
+
+    <div class="portfolio-card">
+        <img src="ПАРТФОЛІО/кабінет рендер 2 копия 2.jpg" alt="">
+    </div>
+
+    <div class="portfolio-card">
+        <img src="ПАРТФОЛІО/кава диван 2 копия.jpg" alt="">
+    </div>
+
+    <div class="portfolio-card">
+        <img src="ПАРТФОЛІО/рендер 2 .1переговорна копия.jpg" alt="">
+    </div>
+
+    <div class="portfolio-card">
+        <img src="ПАРТФОЛІО/рендер 5 вид на переговорну копия.jpg" alt="">
+    </div>
+
+    <div class="portfolio-card">
+        <img src="ПАРТФОЛІО/екстер'єр 6.png" alt="">
+    </div>
+
+    <div class="portfolio-card">
+        <img src="ПАРТФОЛІО/екстер'єр 4.png" alt="">
+    </div>
+
+    <div class="portfolio-card">
+        <img src="ПАРТФОЛІО/екстер'єр 1.png" alt="">
+    </div>
+
+    <div class="portfolio-card">
+        <img src="ПАРТФОЛІО/екстенр'єр 3.png" alt="">
+    </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+    <img id="lightbox-img" src="">
+</div>
+
+<!-- Футер -->
+<footer class="footer">
+    <h2>Соціальні мережі</h2>
+    <div class="social-links">
+        <a href="https://instagram.com/emelianiv_visual" target="_blank" class="social-btn">Instagram</a>
+        <a href="https://www.youtube.com/@emelianiv_visual" target="_blank" class="social-btn">YouTube</a>
+        <a href="https://www.tiktok.com/@emelianiv_visual" target="_blank" class="social-btn">TikTok</a>
+    </div>
+</footer>
+
+<script>
+const images = document.querySelectorAll(".portfolio-card img");
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightbox-img");
+
+images.forEach(img => {
+    img.addEventListener("click", () => {
+        lightbox.style.display = "flex";
+        lightboxImg.src = img.src;
+    });
+});
+
+lightbox.addEventListener("click", () => {
+    lightbox.style.display = "none";
+});
+</script>
+
+</body>
+</html>
